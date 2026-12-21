@@ -13,9 +13,9 @@ let job = 'teacher'; //Uncaught Reference
 const year = 1920; //Uncaught Reference
 
 //Functions
-console.log(addDecl(2, 3)); //5
-console.log(addExpr(2, 3)); //Uncaught Reference
-console.log(addArrow(2, 3)); //Uncaught Reference
+//console.log(addDecl(2, 3)); //5
+//console.log(addExpr(2, 3)); //Uncaught Reference
+//console.log(addArrow(2, 3)); //Uncaught Reference
 
 function addDecl(a, b) {
   return a + b;
@@ -26,3 +26,20 @@ var addExpr = function (a, b) {
 };
 
 var addArrow = (a, b) => a + b;
+
+//Ecample
+
+if (!numProducts) deleteShoppingCart();
+var numProducts = 10;
+
+function deleteShoppingCart() {
+  console.log('All products deleted!');
+}
+
+var x = 1;
+let y = 3;
+const z = 3;
+
+console.log(x === window.x);
+console.log(y === window.y);
+console.log(z === window.z);
