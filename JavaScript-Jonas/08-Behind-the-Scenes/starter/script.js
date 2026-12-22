@@ -2,7 +2,7 @@
 /* Hoisting: Make some types of variables accessible/usable in the code before they are actually declared */
 /* TDZ - Temporal Dead Zone */
 
-/* --------Lesson 1 - Hoisting and TDZ */
+/* --------Lesson 1 - Hoisting and TDZ 
 //Variables
 console.log(me);
 //console.log(job);
@@ -43,3 +43,8 @@ const z = 3;
 console.log(x === window.x);
 console.log(y === window.y);
 console.log(z === window.z);
+*/
+
+/* --------Lesson 2 - The this keyword */
+
+  //• THIS keyword/variable: Special variable that is created for every execution context (every function). Takes the value of (points to) the "owner" of the function the this keyword used.
